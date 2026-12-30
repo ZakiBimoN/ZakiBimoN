@@ -18,7 +18,7 @@ Di luar kode, saya melukis pakaian lewat **Haveavision.brand**.
 ## 👨‍💻 Tentang Saya
 
 - 🎓 Teknik Informatika, Universitas Bina Insani
-- 💼 Magang pengembangan web di PT Dasa Windu Agung
+- 💻 Pernah terlibat dalam pengembangan dan pemeliharaan sistem informasi perusahaan.
 - 📍 Bekasi, Indonesia
 - 🤝 Terbuka untuk peluang sebagai **Web Developer**
 
