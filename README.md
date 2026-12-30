@@ -9,6 +9,7 @@ Di luar kode, saya melukis pakaian lewat **Haveavision.brand**.
 
 [![Portofolio](https://img.shields.io/badge/Portofolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://bimoportofolio.vercel.app)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zakibimo321@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/za_k_bimm)
 
 </div>
 
@@ -46,9 +47,9 @@ Di luar kode, saya melukis pakaian lewat **Haveavision.brand**.
 
 | Proyek | Deskripsi | Teknologi |
 |---|---|---|
-| [**ALAIHIM Team Hub**](https://github.com/ZakiBimoN/alaihim-team-hub) | Jadwal turnamen, skor, dan roster tim esports | Next.js, TypeScript, Tailwind CSS |
-| [**Split OS**](https://github.com/ZakiBimoN/Split-OS) | Bagi tagihan bersama dengan pembacaan struk | Laravel, MySQL, Gemini API, OCR |
-| [**Portofolio**](https://github.com/ZakiBimoN/Portofolio-Bimo) | Website portofolio dengan mini game ([demo](https://bimoportofolio.vercel.app)) | Next.js, Supabase |
+| [**ALAIHIM Team Hub**](https://github.com/ZakiBimoN/alaihim-team-hub) | Platform web tim esports Roblox untuk jadwal turnamen, hasil pertandingan, roster, dan statistik tim. Dibangun dengan Next.js, TypeScript, dan Tailwind CSS. | Next.js, TypeScript, Tailwind CSS |
+| [**Split OS**](https://github.com/ZakiBimoN/Split-OS) | Aplikasi web pembagi tagihan dengan pembacaan struk otomatis menggunakan OCR dan Gemini API. Dibangun dengan Laravel dan MySQL. | Laravel, MySQL, Gemini API, OCR |
+| [**Portofolio**](https://github.com/ZakiBimoN/Portofolio-Bimo) | Website portofolio pribadi dengan mini game, komentar pengunjung, dan konten dinamis. Dibangun dengan Next.js dan Supabase, di-deploy di Vercel. ([demo](https://bimoportofolio.vercel.app)) | Next.js, Supabase |
 
 ## 📌 Pengalaman
 
@@ -62,6 +63,6 @@ Di luar kode, saya melukis pakaian lewat **Haveavision.brand**.
 
 <div align="center">
 
-*Selalu belajar, satu commit setiap kali.*
+*Terus belajar, berani mengeksplorasi, dan berkembang tanpa batas.*
 
 </div>
